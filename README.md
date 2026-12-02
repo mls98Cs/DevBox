@@ -1,16 +1,16 @@
 # DevBox
 CIS201 Laboratory Works
 
-Introduction
+Introduction:
 Maureen Laurice M. Santisteban
 2025164212
 BS Computer Science
 
-Educational Background
+Educational Background:
 Mapua Malayan Colleges Laguna (SHS)
 Mater Ecclesiae School (JHS)
 
-Language Skill
+Language Skills:
 C#
 C++
 Java
